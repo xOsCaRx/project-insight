@@ -1,0 +1,14 @@
+MATRIZ DE RIESGOS Y PLANES DE MITIGACIÓN - ANALÍTICA BI (proyecto_data_bi)
+Actualización: Cierre del Mes 2 (noviembre 2026).
+
+1. Riesgo R-BI-01: Desconfianza ejecutiva en los tableros por inconsistencias en datos GPS de origen.
+- Nivel: Alto.
+- Plan de mitigación activo: Incorporar una capa automática de validación y cuarentena en staging que separe los registros con patente inválida o fecha nula, mostrando en el tablero el porcentaje de cobertura limpia y enviando un reporte automático diario al jefe de flota para corrección.
+
+2. Riesgo R-BI-02: Sobrecosto en facturación cloud antes del cierre del proyecto.
+- Nivel: Medio-Alto.
+- Plan de mitigación activo: Cambiar cargas completas por cargas incrementales particionadas por fecha de despacho y configurar alertas de cuota diaria máxima en el motor de datos.
+
+3. Riesgo R-BI-03: Atraso del lanzamiento del 15 de enero por solicitudes adicionales fuera de alcance (combustible y nuevos KPIs).
+- Nivel: Alto.
+- Plan de mitigación activo: Formalizar control de cambios con el sponsor para blindar los tableros críticos del Hito 4 y postergar el análisis de combustible para un evolutivo del primer trimestre de 2027, además de cerrar por acta una definición única de SLA entre Finanzas y Operaciones.

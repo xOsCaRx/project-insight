@@ -1,0 +1,28 @@
+FICHA GENERAL Y ALCANCE - PROYECTO MIGRACIÓN CRM COMERCIAL (proyecto_crm)
+Cliente interno: Gerencia Comercial RetailSur.
+Fecha de inicio: 1 de octubre de 2026.
+Fecha comprometida de término: 31 de enero de 2027 (duración total: 4 meses).
+Estado actual del corte: Fin del Mes 2 de ejecución (30 de noviembre de 2026).
+
+1. Objetivo del proyecto
+Migrar la operación de ventas B2B (45.000 clientes activos, historial de cotizaciones y flujo de pedidos) desde el CRM legado on-premise hacia el nuevo CRM Cloud corporativo, integrándolo en línea con el ERP SAP de facturación e inventario.
+
+2. Presupuesto inicial aprobado
+El presupuesto base aprobado en el acta de constitución es de 80.000 USD, distribuido en:
+- Equipo de desarrollo y QA: 62.000 USD.
+- Licencias de entorno de pruebas y conectores cloud: 10.000 USD.
+- Reserva de contingencia inicial: 8.000 USD.
+Nota: Revisar siempre los acuerdos aprobados del proyecto para verificar modificaciones posteriores de presupuesto o equipo.
+
+3. Equipo base asignado (Mes 1)
+El equipo inicial está conformado por 5 personas con dedicación al 100%:
+- 1 Líder Técnico (Martín Soto).
+- 2 Desarrolladores Backend Python/Integraciones (Camila Vega y Diego Rojas).
+- 1 Desarrolladora Frontend (Valentina Pérez).
+- 1 Analista QA Funcional (Sebastián Muñoz).
+
+4. Cronograma de hitos principales
+- Hito 1 (Fin Mes 1 - 31 oct): Modelo de datos migrado y módulo de ficha de clientes terminado. (Completado al 100%).
+- Hito 2 (Fin Mes 2 - 30 nov): Integración bidireccional de pedidos y stock con ERP SAP y motor de descuentos. (En retraso).
+- Hito 3 (Fin Mes 3 - 31 dic): Pruebas integrales de usuario (UAT) con supervisores de venta y carga inicial de datos productivos.
+- Hito 4 (Fin Mes 4 - 31 ene): Marcha blanca, capacitación a 120 ejecutivos comerciales y salida en vivo (Go-Live).

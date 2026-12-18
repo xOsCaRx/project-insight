@@ -1,0 +1,17 @@
+REPORTE DE ESTADO AL MES 2, DESVIACIONES Y ALERTAS TEMPRANAS - ANALÍTICA BI (proyecto_data_bi)
+Fecha de corte: 30 de noviembre de 2026 (2 meses de operación).
+
+1. Avance físico y financiero
+- Avance planificado al cierre del Mes 2: 55%.
+- Avance real alcanzado al cierre del Mes 2: 48%.
+- Desviación de plazo: -7 puntos porcentuales (cerca de 8 días hábiles de atraso en el modelo de flota y logística).
+- Ejecución presupuestaria acumulada: 29.800 USD ejecutados (un 8% por encima de lo presupuestado para esta fecha debido a mayor gasto en cómputo cloud por reprocesamientos completos).
+
+2. Detalle de desviaciones actuales
+- Baja calidad de datos de origen en sucursales del sur: El 22% de los archivos diarios enviados por el proveedor de GPS regional traen patentes con formatos distintos, registros duplicados o marcas de tiempo nulas, distorsionando el cálculo de SLA de entregas.
+- Presión por alcance no contemplado (Scope Creep): El Gerente de Operaciones solicitó en dos reuniones de seguimiento agregar un séptimo tablero de rendimiento de combustible por chofer, cuya fuente de datos (tarjetas de carga de combustible) ni siquiera está conectada.
+
+3. Alertas tempranas levantadas para el liderazgo
+- Alerta temprana 1 (Desvío en costos de cómputo cloud): Las pruebas de recarga histórica completa sin particionamiento consumieron el 65% del presupuesto cloud de todo el proyecto en solo dos meses.
+- Alerta temprana 2 (Falta de dueño de datos en Operaciones): Nadie en las sucursales regionales corrige las patentes mal cargadas en origen, por lo que los errores reaparecen cada mañana en el pipeline.
+- Alerta temprana 3 (Diferencia de criterios en KPI de SLA): Finanzas y Operaciones calculan de manera distinta los pedidos reprogramados por el cliente, bloqueando el visto bueno del tablero principal.

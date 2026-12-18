@@ -1,0 +1,32 @@
+name: project-insight
+
+services:
+  api:
+    build: .
+    image: project-insight-api:1.0
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      MODELO_CHAT: ${MODELO_CHAT:-gemini-3.6-flash}
+      MODELO_EMBEDDINGS: ${MODELO_EMBEDDINGS:-models/gemini-embeddings-001}
+      TARIFA_ENTRADA_X1M: ${TARIFA_ENTRADA_X1M:-0.30}
+      TARIFA_SALIDA_X1M: ${TARIFA_SALIDA_X1M:-2.50}      
+    volumes:
+      - chroma_datos:/app/chroma_db
+      - ./logs:/app/logs
+      - ./data:/app/data
+    ports:
+      - "8000:8000"
+
+  interfaz:
+    build: ./api/interfaz
+    image: project-insight-interfaz:1.0
+    environment:
+      API_URL: http://api:8000
+    ports:
+      - "8080:8000"
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  chroma_datos:

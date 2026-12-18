@@ -1,0 +1,17 @@
+REPORTE DE ESTADO AL MES 2, DESVIACIONES Y ALERTAS TEMPRANAS - APP MÓVIL (proyecto_app_movil)
+Fecha de corte: Mes 2 cumplido de ejecución.
+
+1. Avance físico y financiero
+- Avance planificado al cierre del Mes 2: 40%.
+- Avance real alcanzado al cierre del Mes 2: 37%.
+- Desviación de plazo: -3 puntos porcentuales (aproximadamente 1 semana de desfase concentrada en el flujo de pago de cuotas).
+- Ejecución presupuestaria acumulada: 46.000 USD ejecutados dentro de la curva esperada.
+
+2. Detalle de desviaciones actuales
+- Cambio normativo en pasarela de pagos: El proveedor externo PayLatam actualizó de forma obligatoria su flujo de validación 3DS 2.2 a mitad del Mes 2, invalidando las pantallas webview que ya estaban construidas.
+- Requisito adicional de Ciberseguridad: El comité de Riesgo Operacional exigió incorporar biometría nativa (FaceID / huella) como requisito obligatorio para autorizar el bloqueo/desbloqueo de tarjetas antes del lanzamiento, tarea que originalmente estaba pensada como mejora opcional post-lanzamiento.
+
+3. Alertas tempranas levantadas para el liderazgo
+- Alerta temprana 1 (Inestabilidad del Sandbox externo): El entorno de pruebas de PayLatam ha estado caído el 35% del horario laboral en las últimas dos semanas, bloqueando las pruebas end-to-end del equipo mobile.
+- Alerta temprana 2 (Tiempos de revisión de Apple App Store): El cronograma original consideró solo 3 días para la aprobación en tiendas, cuando el promedio reciente para apps financieras nuevas en Apple supera los 8 a 10 días hábiles.
+- Alerta temprana 3 (Dependencia de certificado APNs): El área de Infraestructura aún no renueva la cuenta corporativa Apple Developer Enterprise que vence a mediados del Mes 3.

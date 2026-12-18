@@ -1,0 +1,26 @@
+[
+  {
+    "id": "AC-01",
+    "fecha": "2026-11-05",
+    "categoria": "equipo",
+    "descripcion": "Se aprueba incorporar 1 Analista QA externo part-time (50% dedicación) durante los meses 2 y 3 para reforzar las pruebas de integración con SAP."
+  },
+  {
+    "id": "AC-02",
+    "fecha": "2026-11-18",
+    "categoria": "presupuesto",
+    "descripcion": "Comité aprueba ampliación presupuestaria de 4.500 USD para cubrir el refuerzo QA externo. El presupuesto total actualizado pasa de 80.000 USD a 84.500 USD."
+  },
+  {
+    "id": "AC-03",
+    "fecha": "2026-11-25",
+    "categoria": "alcance",
+    "descripcion": "Se acuerda mover la migración de reportes históricos anteriores a 2022 a una Fase 2 post Go-Live, protegiendo la salida en vivo del 31 de enero de 2027."
+  },
+  {
+    "id": "AC-04",
+    "fecha": "2026-12-18",
+    "categoria": "equipo",
+    "descripcion": "Salida temporal o definitiva de 2 desarrolladores del equipo para ir a apoyar a otro proyecto, reduciendo la capacidad técnica actual."
+  }
+]

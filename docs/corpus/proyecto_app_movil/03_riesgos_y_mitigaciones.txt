@@ -1,0 +1,14 @@
+MATRIZ DE RIESGOS Y PLANES DE MITIGACIÓN - APP MÓVIL (proyecto_app_movil)
+Actualización: Cierre del Mes 2.
+
+1. Riesgo R-APP-01: Bloqueo del desarrollo mobile por caídas recurrentes del sandbox de PayLatam.
+- Nivel: Alto.
+- Plan de mitigación activo: El desarrollador backend construyó un servicio simulado (mock server) que replica las respuestas 3DS 2.2 de PayLatam para destrabar el desarrollo y las pruebas automatizadas locales, dejando una ventana acotada de validación contra el proveedor real.
+
+2. Riesgo R-APP-02: Hallazgos críticos en el pentesting del Mes 4 que obliguen a rehacer flujos de autenticación.
+- Nivel: Alto.
+- Plan de mitigación activo: Realizar una revisión temprana de arquitectura de seguridad (pre-auditoría) en la semana 2 del Mes 3 junto al oficial de seguridad, verificando almacenamiento seguro de tokens en Keychain/Keystore.
+
+3. Riesgo R-APP-03: Rechazo o demora en la publicación de iOS App Store que postergue el lanzamiento del 15 de marzo.
+- Nivel: Medio-Alto.
+- Plan de mitigación activo: Enviar una versión preliminar por TestFlight en la última semana del Mes 4 para pre-validar permisos sensibles (biometría y notificaciones) y reservar un colchón explícito de 10 días hábiles antes del Go-Live.

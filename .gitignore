@@ -1,0 +1,35 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Variables de entorno (secretos, nunca se sube)
+.env
+
+# Cachés y compilados de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Vector store local: se regenera con `python3 -m src.rag_indexer`
+chroma_db/*
+!chroma_db/.gitkeep
+
+# Registros generados en ejecución (latencia, costos, trazas)
+logs/*
+!logs/.gitkeep
+*.jsonl
+
+# Conversaciones de prueba generadas en local
+data/conversaciones/*.json
+
+# Archivos del sistema operativo (Mac / Windows) y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs generales
+*.log
+credenciales.json

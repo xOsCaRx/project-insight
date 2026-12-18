@@ -1,0 +1,20 @@
+[
+  {
+    "id": "AC-01",
+    "fecha": "2026-11-08",
+    "categoria": "alcance",
+    "descripcion": "Se acuerda con el sponsor priorizar 4 tableros críticos para el 15 de enero (Entregas/SLA, Costos por Ruta, Disponibilidad de Flota y Margen por Cliente), dejando Productividad de Bodegas y Merma sujetos al saneamiento de datos regionales y descartando el tablero de combustible para esta etapa."
+  },
+  {
+    "id": "AC-02",
+    "fecha": "2026-11-22",
+    "categoria": "presupuesto",
+    "descripcion": "Se aprueba incremento de 3.000 USD en la partida de infraestructura cloud para cubrir el entorno de cuarentena de datos y reprocesos iniciales. Presupuesto total actualizado: 58.000 USD."
+  },
+  {
+    "id": "AC-03",
+    "fecha": "2026-12-18",
+    "categoria": "presupuesto",
+    "descripcion": "Se reduce el presupuesto en 3.000 USD, regresando a la línea base original de 55.000 USD y anulando el incremento destinado al entorno de cuarentena cloud (reversión de AC-02)."
+  }
+]

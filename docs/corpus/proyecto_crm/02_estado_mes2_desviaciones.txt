@@ -1,0 +1,17 @@
+REPORTE DE ESTADO AL MES 2, DESVIACIONES Y ALERTAS TEMPRANAS - PROYECTO CRM (proyecto_crm)
+Fecha de corte: 30 de noviembre de 2026 (2 meses de operación cumplidos).
+
+1. Avance físico y financiero
+- Avance planificado al cierre del Mes 2: 50%.
+- Avance real alcanzado al cierre del Mes 2: 42%.
+- Desviación de plazo: -8 puntos porcentuales, equivalentes a 2 semanas de atraso en la ruta crítica.
+- Ejecución presupuestaria acumulada al Mes 2: 41.500 USD consumidos.
+
+2. Detalle de desviaciones actuales
+- Desviación técnica principal: El conector con el ERP SAP legado presenta caídas por timeout cuando se envían lotes superiores a 500 pedidos simultáneos. Esto obligó a rediseñar la sincronización síncrona hacia una cola asíncrona no prevista inicialmente.
+- Desviación funcional: La Gerencia Comercial tardó 9 días hábiles más de lo acordado en entregar la matriz definitiva de descuentos por volumen mayorista, frenando el cierre de reglas de negocio del Hito 2.
+
+3. Alertas tempranas levantadas para el liderazgo
+- Alerta temprana 1 (Sobrecarga en Backend): Camila Vega y Diego Rojas registraron un promedio de 12 horas extra semanales durante las últimas tres semanas por resolver incidencias del conector SAP. Existe riesgo alto de desgaste si no se equilibra la carga en el Mes 3.
+- Alerta temprana 2 (Cuello de botella en QA): Con el atraso del Hito 2, las pruebas de integración se están acumulando para la primera quincena de diciembre, comprimiendo la ventana de UAT antes de las fiestas de fin de año.
+- Alerta temprana 3 (Disponibilidad de usuarios clave): Los supervisores comerciales tendrán cierre de campaña navideña entre el 15 y el 24 de diciembre, lo que reducirá su disponibilidad para ejecutar pruebas UAT.

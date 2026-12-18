@@ -1,0 +1,20 @@
+[
+  {
+    "id": "AC-01",
+    "fecha": "2026-11-12",
+    "categoria": "equipo",
+    "descripcion": "Se aprueba sumar 1 desarrollador React Native semi-senior al equipo desde la segunda quincena del Mes 2 para absorber el requerimiento obligatorio de biometría. El equipo pasa de 6 a 7 integrantes."
+  },
+  {
+    "id": "AC-02",
+    "fecha": "2026-11-20",
+    "categoria": "presupuesto",
+    "descripcion": "Se autoriza utilizar 6.000 USD de la bolsa de contingencia para financiar al nuevo desarrollador mobile. El presupuesto total se mantiene en 110.000 USD y la contingencia disponible queda en 6.000 USD."
+  },
+  {
+    "id": "AC-03",
+    "fecha": "2026-12-18",
+    "categoria": "equipo",
+    "descripcion": "Se retira a un desarrollador del equipo, reduciendo nuevamente la capacidad de desarrollo para ajustar el proyecto."
+  }
+]

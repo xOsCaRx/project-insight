@@ -1,0 +1,18 @@
+MATRIZ DE RIESGOS Y PLANES DE MITIGACIÓN - PROYECTO CRM (proyecto_crm)
+Actualización: Cierre del Mes 2 (noviembre 2026).
+
+1. Riesgo R-CRM-01: Incumplimiento de fecha de Go-Live (31 de enero) por atraso acumulado en integración SAP.
+- Nivel: Alto (Probabilidad Alta / Impacto Alto).
+- Plan de mitigación activo: Implementar cola intermedia de mensajería para procesar pedidos en bloques de 200 registros con reintentos automáticos, y desacoplar reportes históricos no críticos pasándolos a una Fase 2 posterior a la salida a producción.
+
+2. Riesgo R-CRM-02: Baja participación de usuarios comerciales en pruebas UAT de diciembre.
+- Nivel: Medio-Alto.
+- Plan de mitigación activo: Adelantar sesiones guiadas de validación de 45 minutos dos veces por semana con 3 referentes designados por la Gerencia Comercial, en lugar de esperar un bloque único de pruebas a fin de mes.
+
+3. Riesgo R-CRM-03: Fuga o agotamiento de desarrolladores backend clave.
+- Nivel: Medio.
+- Plan de mitigación activo: Congelar nuevos requerimientos estéticos de frontend durante el Mes 3, eliminar despliegue los viernes por la tarde y apoyar las pruebas con recurso QA adicional para liberar a los desarrolladores de pruebas manuales repetitivas.
+
+4. Riesgo R-CRM-04: Datos duplicados de clientes en la base legada (RUT/ID repetidos).
+- Nivel: Medio.
+- Plan de mitigación activo: Ejecutar script de perfilamiento y limpieza previo al simulacro de migración del 18 de diciembre, enviando listado de duplicados a Operaciones Comerciales.

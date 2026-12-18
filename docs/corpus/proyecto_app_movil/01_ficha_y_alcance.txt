@@ -1,0 +1,29 @@
+FICHA GENERAL Y ALCANCE - PROYECTO APP MÓVIL DE AUTOGESTIÓN (proyecto_app_movil)
+Cliente interno: Gerencia de Canales Digitales FinanPlus.
+Fecha de inicio: 15 de octubre de 2026.
+Fecha comprometida de término: 15 de marzo de 2027 (duración total: 5 meses).
+Estado actual del corte: Fin del Mes 2 de operación (15 de diciembre de 2026).
+
+1. Objetivo del proyecto
+Desarrollar y publicar en App Store (iOS) y Google Play (Android) la nueva aplicación móvil de autogestión en React Native para 180.000 clientes activos, permitiendo consulta de estado de cuenta, pago de cuotas en línea, bloqueo temporal de tarjetas y notificaciones push.
+
+2. Presupuesto inicial aprobado
+Presupuesto total inicial: 110.000 USD, compuesto por:
+- Célula de ingeniería y diseño: 85.000 USD.
+- Servicios externos (pasarela de pagos, mensajería push y pruebas de seguridad): 13.000 USD.
+- Bolsa de contingencia inicial: 12.000 USD.
+
+3. Equipo base asignado (Mes 1)
+Célula inicial de 6 integrantes:
+- 1 Líder Técnico Mobile (Andrea Fuentes).
+- 2 Desarrolladores React Native (Lucas Herrera y Sofía Castro).
+- 1 Desarrollador Backend BFF Node.js (Matías Silva).
+- 1 Diseñadora UX/UI (Paula Contreras).
+- 1 Ingeniero QA Automatización (Javier Morales).
+
+4. Cronograma de hitos principales
+- Hito 1 (Mes 1): Diseño UX validado, arquitectura base React Native + BFF y login estándar con JWT. (Completado).
+- Hito 2 (Mes 2): Consulta de productos, bloqueo de tarjetas e integración con pasarela de pagos PayLatam. (Completado parcialmente).
+- Hito 3 (Mes 3): Notificaciones push, autenticación biométrica y cierre funcional de pagos.
+- Hito 4 (Mes 4): Pentesting de ciberseguridad, corrección de vulnerabilidades y beta cerrada con 200 clientes.
+- Hito 5 (Mes 5): Revisión en tiendas oficiales Apple/Google y despliegue gradual en producción.

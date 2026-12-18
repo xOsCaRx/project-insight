@@ -1,0 +1,19 @@
+# --- LangChain -----------------------------------------------------------------
+langchain-core>=1.0            # Prompts, Runnables (LCEL), mensajes, herramientas (@tool)
+langchain-classic>=1.0         # AgentExecutor y create_tool_calling_agent
+langchain-text-splitters>=1.0  # RecursiveCharacterTextSplitter
+langchain-google-genai>=3.0    # ChatGoogleGenerativeAI y GoogleGenerativeAIEmbeddings
+langchain-chroma>=1.0          # Integración de Chroma como vector store
+chromadb>=1.0                  # Motor de la base vectorial
+
+# --- API -------------------------------------------------------------------------
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+
+# --- Utilidades ------------------------------------------------------------------
+python-dotenv>=1.0             # Lee el archivo .env
+
+# --- Pruebas ---------------------------------------------------------------------
+pytest>=8.0
+httpx>=0.27

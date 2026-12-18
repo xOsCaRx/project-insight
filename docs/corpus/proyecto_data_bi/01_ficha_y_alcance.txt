@@ -1,0 +1,26 @@
+FICHA GENERAL Y ALCANCE - PLATAFORMA DE ANALÍTICA GERENCIAL (proyecto_data_bi)
+Cliente interno: Gerencia de Operaciones y Finanzas LogiAndes.
+Fecha de inicio: 1 de octubre de 2026.
+Fecha comprometida de término: 15 de enero de 2027 (duración total: 3,5 meses).
+Estado actual del corte: Fin del Mes 2 de operación (30 de noviembre de 2026).
+
+1. Objetivo del proyecto
+Construir un Data Warehouse centralizado en la nube y disponibilizar 6 tableros ejecutivos automatizados con actualización diaria (Entregas a Tiempo/SLA, Costos por Ruta, Disponibilidad de Flota, Margen por Cliente, Productividad de Bodegas y Merma Operativa).
+
+2. Presupuesto inicial aprobado
+Presupuesto base aprobado: 55.000 USD, dividido en:
+- Equipo especialista de datos y BI: 42.000 USD.
+- Consumo de infraestructura cloud, almacenamiento y licencias BI: 8.000 USD.
+- Contingencia inicial: 5.000 USD.
+
+3. Equipo base asignado (Mes 1)
+Equipo inicial de 4 especialistas:
+- 1 Arquitecta de Datos / Líder del Proyecto (Carolina Navarro).
+- 2 Ingenieros de Datos ETL/ELT (Felipe Araya y Tomás Bustamante).
+- 1 Especialista en Visualización BI (Daniela Ríos).
+
+4. Cronograma de hitos principales
+- Hito 1 (Mes 1): Aprovisionamiento cloud, ingesta automatizada desde sistema ERP contable y WMS de bodegas. (Completado).
+- Hito 2 (Mes 2): Ingesta de telemetría GPS de flota regional, modelo dimensional y primeros 3 tableros en ambiente de revisión. (En desviación).
+- Hito 3 (Mes 3): Construcción de tableros restantes, cuadratura contable con Finanzas y optimización de costos de consulta.
+- Hito 4 (Quincena enero): Capacitación a gerentes zonales y paso a operación continua.
